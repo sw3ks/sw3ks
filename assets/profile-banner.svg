@@ -1,29 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="t d">
-<title id="t">sw3ks — signal, noise, iteration</title><desc id="d">A maximalist experimental systems profile banner with oscilloscope traces, orbital paths, grid and technical annotations.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">sw3ks — monochrome manga banner</title>
+<desc id="desc">Black and white manga-inspired illustration of two hands reaching toward each other, with ink stippling and a quiet editorial layout.</desc>
 <defs>
- <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050812"/><stop offset=".55" stop-color="#0b1427"/><stop offset="1" stop-color="#17132c"/></linearGradient>
- <linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
- <pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8aa4c9" stroke-opacity=".12"/></pattern>
- <filter id="gl"><feGaussianBlur stdDeviation="16"/></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#080808"/><stop offset="1" stop-color="#171717"/></linearGradient>
+ <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#fff" opacity=".55"/></pattern>
+ <pattern id="fine" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#fff" opacity=".4"/></pattern>
+ <clipPath id="leftHand"><path d="M610 156 C570 143 548 126 526 105 L474 52 Q464 42 454 52 Q447 61 456 72 L494 118 L423 64 Q412 55 403 65 Q396 74 407 84 L481 147 L400 104 Q388 98 381 109 Q376 119 389 128 L477 183 L424 169 Q409 165 404 177 Q400 189 417 196 L504 231 Q547 247 597 232 L633 205Z"/></clipPath>
+ <clipPath id="rightHand"><path d="M670 158 C710 146 736 128 760 105 L811 58 Q821 48 831 58 Q838 67 828 78 L790 121 L862 70 Q873 61 882 71 Q889 80 878 90 L804 151 L886 109 Q898 103 905 114 Q910 124 897 133 L809 188 L866 174 Q881 170 886 182 Q890 194 873 201 L786 236 Q744 251 693 236 L658 208Z"/></clipPath>
 </defs>
-<rect width="1200" height="390" rx="22" fill="url(#b)"/><rect width="1200" height="390" rx="22" fill="url(#g)"/>
-<circle cx="930" cy="190" r="120" fill="#4f46e5" opacity=".18" filter="url(#gl)"/>
-<g fill="none" stroke="url(#c)">
- <ellipse cx="940" cy="190" rx="210" ry="90" transform="rotate(-24 940 190)" stroke-width="1.6" opacity=".7"/>
- <ellipse cx="940" cy="190" rx="160" ry="58" transform="rotate(28 940 190)" stroke-width="1" opacity=".45"/>
- <circle cx="940" cy="190" r="5" fill="#67e8f9" stroke="none"/>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<path d="M0 25H1200M0 335H1200" stroke="#555" stroke-width="1" opacity=".55"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M610 156 C570 143 548 126 526 105 L474 52 Q464 42 454 52 Q447 61 456 72 L494 118 L423 64 Q412 55 403 65 Q396 74 407 84 L481 147 L400 104 Q388 98 381 109 Q376 119 389 128 L477 183 L424 169 Q409 165 404 177 Q400 189 417 196 L504 231 Q547 247 597 232 L633 205" stroke-width="2.2"/>
+ <path d="M670 158 C710 146 736 128 760 105 L811 58 Q821 48 831 58 Q838 67 828 78 L790 121 L862 70 Q873 61 882 71 Q889 80 878 90 L804 151 L886 109 Q898 103 905 114 Q910 124 897 133 L809 188 L866 174 Q881 170 886 182 Q890 194 873 201 L786 236 Q744 251 693 236 L658 208" stroke-width="2.2"/>
+ <path d="M597 232 Q622 247 650 232 L693 236" stroke-width="1.5" opacity=".7"/>
+ <path d="M606 154 Q626 170 642 177 Q655 171 670 158" stroke-width="1.4" opacity=".75"/>
 </g>
-<path d="M650 270h70l18-25 18 50 24-92 22 67h42l16-18 18 18h72" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".85"/>
-<path d="M650 292h105m30 0h40m30 0h150" stroke="#818cf8" stroke-width="1" opacity=".5"/>
-<g fill="#8ba4c7" font-family="monospace" font-size="11" opacity=".8">
- <text x="830" y="70">SYS_ID: SW3KS / 001</text><text x="830" y="88">SIGNAL INTEGRITY: UNKNOWN</text>
- <text x="1040" y="320">LAT 42.87 / LON 74.59</text><text x="1040" y="337">UTC+06:00</text>
- <text x="650" y="235">FIG. 01 — SIGNAL TRACE</text>
+<g clip-path="url(#leftHand)"><rect x="370" y="40" width="270" height="220" fill="url(#dots)"/></g>
+<g clip-path="url(#rightHand)"><rect x="650" y="40" width="270" height="220" fill="url(#dots)"/></g>
+<g fill="none" stroke="#fff" stroke-width=".8" opacity=".45">
+ <path d="M365 58l35 30m-50 3l46 38m-40 4l58 37m-45 7l54 33M835 54l-35 34m51 3l-46 38m40 4l-58 37m45 7l-54 33"/>
+ <path d="M600 180h-20m40 0h20" stroke-dasharray="2 5"/>
 </g>
-<text x="76" y="142" fill="#e5f2ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-4">sw3ks_</text>
-<rect x="82" y="166" width="90" height="4" rx="2" fill="url(#c)"/>
-<text x="82" y="216" fill="#c1d1e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">signal / noise / iteration</text>
-<text x="82" y="275" fill="#7f9ab9" font-family="monospace" font-size="13" letter-spacing="2">PHONETICS × COMPUTATION × SYSTEMS</text>
-<text x="82" y="330" fill="#4e6787" font-family="monospace" font-size="11">BUILD SMALL MODELS. ASK UNREASONABLY SPECIFIC QUESTIONS.</text>
-<path d="M40 40h35M40 40v35M1160 40h-35M1160 40v35M40 350h35M40 350v-35M1160 350h-35M1160 350v-35" fill="none" stroke="#67e8f9" stroke-opacity=".5"/>
+<g fill="#f5f5f5" font-family="Arial,Helvetica,sans-serif">
+ <text x="64" y="132" font-size="66" font-weight="700" letter-spacing="-3">sw3ks</text>
+ <text x="68" y="173" font-size="18" fill="#bdbdbd" letter-spacing="2">SOFTWARE / AI / ENGINEERING</text>
+ <text x="68" y="290" font-family="monospace" font-size="12" fill="#777" letter-spacing="2">白黒 · BUILDING IN PROGRESS</text>
+ <text x="1135" y="315" font-family="monospace" font-size="10" fill="#777" text-anchor="end">FIG. 001 — REACH</text>
+</g>
+<g fill="none" stroke="#777" opacity=".5"><path d="M36 36h24M36 36v24M1164 36h-24M1164 36v24M36 324h24M36 324v-24M1164 324h-24M1164 324v-24"/></g>
 </svg>
