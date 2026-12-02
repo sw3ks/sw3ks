@@ -1,38 +1,30 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="sw3ks — signal/noise/iteration"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Monochrome manga-style banner — sw3ks"/>
 
-<a href="https://github.com/sw3ks"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=computational+curiosity+%2F%2F+human+hardware;phonetics+%C3%97+signal+processing+%C3%97+adaptive+systems;orbital+geometry+%C3%97+energy+resilience;building+small+proofs+for+large+questions" alt="Typing SVG"/></a>
+# 影 — sw3ks
 
-<br/>
+**Student Developer · Software Engineering · AI / ML**
 
-![Profile views](https://komarev.com/ghpvc/?username=sw3ks&style=for-the-badge&color=0b1020&label=OBSERVERS)
-![Status](https://img.shields.io/badge/STATUS-ITERATING-7dd3fc?style=for-the-badge&labelColor=0b1020)
-![Timezone](https://img.shields.io/badge/UTC%2B6-BISHKEK-818cf8?style=for-the-badge&labelColor=0b1020)
+*Building things, breaking assumptions, learning as I go.*
+
+<img src="https://komarev.com/ghpvc/?username=sw3ks&style=flat-square&color=eeeeee&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-<div align="center">
+##  About Me
 
-### FIELD_NOTES // 001
+Hey, I'm **sw3ks** — a student developer interested in software, machine learning, and the engineering behind real-world systems.
 
-**A student developer orbiting the overlap between software, physical systems, and oddly specific questions.**
+I enjoy taking an idea, figuring out how it could work, and turning it into something testable.
 
-*Not a startup. Not a lab. Just an unreasonable number of tabs open.*
+- Currently exploring **Python, backend development, AI/ML, and simulation**
+- Interested in **scientific computing, space, energy systems, and human perception**
+- I learn best by building projects and improving them through feedback
 
-</div>
-
-## 01 / operating_theory
-
-I like projects where abstract ideas have to survive contact with reality: a simulation needs assumptions, a prototype needs constraints, and a research claim needs evidence.
-
-- **Primary vectors** — software engineering, computational modelling, applied research
-- **Recurring anomalies** — speech perception, energy resilience, lunar geometry, adaptive systems
-- **Method** — define the system → make a small model → test the assumptions → document what broke
-
-## 02 / selected_experiments
+##  Selected Projects
 
 <table>
 <tr>
@@ -40,22 +32,18 @@ I like projects where abstract ideas have to survive contact with reality: a sim
 
 ### [LASTLIGHT](https://github.com/pablo228sos/lastlight)
 
-**ENERGY SYSTEMS / DIGITAL TWIN**
+A simulation platform for exploring how solar and battery systems can support critical loads during grid outages.
 
-A small-object solar + battery resilience simulator. Exploring dispatch logic, critical loads, and what happens when the grid disappears.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript)
+<sub>TypeScript · Energy systems · Simulation</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### [SSP-System](https://github.com/sw3ks/SSP-System)
 
-**PHONETICS / ADAPTIVE LEARNING**
+A research-oriented concept exploring phonetic contrast training, audio delivery, and adaptive practice.
 
-A research-oriented concept around phonetic contrast training, audio-delivery methods, and adaptive practice. Experimental, not clinically validated.
-
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python)
+<sub>Python · Phonetics · Research</sub>
 
 </td>
 </tr>
@@ -64,66 +52,52 @@ A research-oriented concept around phonetic contrast training, audio-delivery me
 
 ### [KoichuGuard](https://github.com/pablo228sos/KoichuGuard)
 
-**APPLIED SOFTWARE / PROTOTYPING**
+An applied software project developed through research, implementation, and iteration.
 
-A practical software project developed through iterative research, implementation, and refinement.
+<sub>Software · Prototyping</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### [LUNA—VIEW](https://github.com/pablo228sos/Nasa_ZXCteam)
 
-**LUNAR GEOMETRY / SCIENTIFIC VISUALIZATION**
+A lunar visualization project exploring terrain, mission geometry, and source-linked evidence.
 
-A space-focused project exploring lunar terrain, Sun/Earth mission geometry, movable study points, and source-linked evidence.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript)
+<sub>JavaScript · 3D visualization · Space</sub>
 
 </td>
 </tr>
 </table>
 
-## 03 / current_toolchain
+## Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0b1020?style=for-the-badge&logo=python&logoColor=7dd3fc)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b1020?style=for-the-badge&logo=typescript&logoColor=7dd3fc)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1020?style=for-the-badge&logo=javascript&logoColor=facc15)
-![FastAPI](https://img.shields.io/badge/FastAPI-0b1020?style=for-the-badge&logo=fastapi&logoColor=34d399)
-![Git](https://img.shields.io/badge/Git-0b1020?style=for-the-badge&logo=git&logoColor=f97316)
-![GitHub](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=ffffff)
+<img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,git,github,vscode&theme=dark" alt="Tech stack"/>
 
 </div>
 
-## 04 / activity_telemetry
+## GitHub Stats
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sw3ks&show_icons=true&hide_border=true&bg_color=0b1020&title_color=7dd3fc&icon_color=818cf8&text_color=cbd5e1&ring_color=7dd3fc&include_all_commits=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sw3ks&layout=compact&hide_border=true&bg_color=0b1020&title_color=7dd3fc&text_color=cbd5e1" alt="Top languages"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sw3ks&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&icon_color=aaaaaa&text_color=cccccc" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sw3ks&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=cccccc" alt="Top languages"/>
+
 </div>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sw3ks&bg_color=0b1020&color=7dd3fc&line=818cf8&point=e2e8f0&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sw3ks&bg_color=0d0d0d&color=dddddd&line=999999&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph"/>
+
 </div>
-
-## 05 / presently_investigating
-
-~~~text
-[01] how much can a simple model explain before it lies?
-[02] can adaptive practice be made measurable?
-[03] where do simulation assumptions become the actual problem?
-[04] why does every interesting question create three more tabs?
-~~~
 
 ---
 
 <div align="center">
 
-<sub>END OF TRANSMISSION // BUILD — MEASURE — REVISE</sub>
+**Thanks for stopping by.**
 
-<br/>
-
-**sw3ks** · Bishkek, KG · [GitHub](https://github.com/sw3ks)
+<sub>静かに作って、少しずつ前へ。</sub>
 
 </div>
